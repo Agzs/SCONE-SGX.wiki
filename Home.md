@@ -10,5 +10,5 @@ SCONE (Secure CONtainer Environment) 机密计算平台，借助Intel SGX（Soft
 
 [scontain docker](https://hub.docker.com/u/sconecuratedimages)
 
-[iExec docker](https://hub.docker.com/u/iexechub 内含SCONE+iExec)
+[iExec docker](https://hub.docker.com/u/iexechub)
 
