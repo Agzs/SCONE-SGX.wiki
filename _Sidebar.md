@@ -12,7 +12,10 @@
 
 [Hello-World](https://github.com/Agzs/SCONE-SGX/wiki/Hello-World)
 
+[编程语言demo](https://github.com/Agzs/SCONE-SGX/wiki/编程语言demo)
+
 []()
+
 
 ### 解析
 
