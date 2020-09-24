@@ -63,6 +63,8 @@ function determine_sgx_device {
 ```sh
 source dsh.sh
 
+determine_sgx_device
+
 echo $SGXDEVICE
 ```
 
