@@ -74,6 +74,7 @@ docker pull sconecuratedimages/checksgx:latest
 
 docker pull sconecuratedimages/crosscompilers:ubuntu18.04
 ```
+> 可以[BaiduYun](https://pan.baidu.com/s/1z4Iq1TfsEQ5kJIU_-R6TXA)下载镜像，`docker load -i scone-images`导入镜像
 
 ### 6. Container内检查SGX device
 ```bash
