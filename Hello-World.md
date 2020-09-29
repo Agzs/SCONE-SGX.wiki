@@ -59,7 +59,7 @@ Hello World
 ```
 > The output shows that SCONE is running in hardware mode `export SCONE_MODE=hw`
 
-5. 退出容器，在Host上进行配置
+5. 退出容器，在Host上进行配置，官方没有给出解释。。
 ```
 exit
 
